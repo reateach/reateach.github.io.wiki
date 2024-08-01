@@ -1,5 +1,5 @@
 ## Welcome to the reateach.github.io wiki!
 
-# Return for more information.
+### Return for more information.
 
 
